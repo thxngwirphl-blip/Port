@@ -1,0 +1,45 @@
+header {
+    font-size: 40px;
+    position: relative;
+    text-align: center;
+
+}
+
+.ui {
+    position: relative;
+  left: 320px;
+}
+
+.ko {
+    position: relative;
+  left: 400px;
+}
+
+.f {
+  position: relative;
+  bottom: 50px;
+  left: 750px;
+}
+
+.g {
+  position: relative;
+  bottom: 50px;
+  left: 750px;
+}
+
+.TH {
+    position: relative;
+  left: 300px;
+}
+
+.E {
+  position: relative;
+  bottom: 50px;
+  left: 750px;
+}
+
+.U {
+    position: relative;
+    text-decoration: none;
+  left: 750px;
+}

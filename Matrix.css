@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'matrix';
+    src: url(matrix.ttf);
+}
+
+
+header {
+    color:#36ba01;
+    font-family: Unispace;
+    text-shadow: 1px 1px 10px #00ff2b;
+    font-size: 60px;
+    margin: 0;
+    height: 100vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    
+}
+
+body {
+    background-image: url("Picture/c59ad2bd4ad2fbacd04017debc679ddb.gif");
+    background-size: cover; /* ปรับขนาดเต็มจอ */
+    background-repeat: no-repeat;
+    background-position: center;
+}

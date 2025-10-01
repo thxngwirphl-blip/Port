@@ -1,0 +1,25 @@
+header {
+    background-color: rgba(0, 0, 0, 0.973);
+    padding: 25px;
+    color: rgba(3, 31, 192, 0.808);
+    text-align: center;
+    font-size: 50px;
+}
+
+.Eiv {
+    text-align: center;
+    font-size:25px;
+}
+
+img {
+    position: relative;
+    align-items: center;
+}
+
+.J {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
